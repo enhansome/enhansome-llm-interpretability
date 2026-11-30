@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "Continuum-AI-Corp",
             "repo": "OrcaReplay",
-            "stars": 1251,
+            "stars": 1257,
             "topics": [
               "agent-debugging",
               "agent-tracing",
@@ -56,7 +56,7 @@
             "open_issues": 288,
             "owner": "vanna-ai",
             "repo": "vanna",
-            "stars": 23782,
+            "stars": 23786,
             "topics": [
               "agent",
               "ai",
@@ -82,11 +82,11 @@
             "id": 564072810,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T12:09:13Z",
-            "open_issues": 1317,
+            "last_commit": "2026-11-30T18:42:52Z",
+            "open_issues": 1313,
             "owner": "Arize-ai",
             "repo": "phoenix",
-            "stars": 12479,
+            "stars": 12490,
             "topics": [
               "agents",
               "ai-monitoring",
@@ -120,11 +120,11 @@
             "id": 529394355,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T03:33:58Z",
+            "last_commit": "2026-11-30T17:02:53Z",
             "open_issues": 21,
             "owner": "TransformerLensOrg",
             "repo": "TransformerLens",
-            "stars": 4113,
+            "stars": 4116,
             "topics": []
           },
           "first_seen": "2026-08-28T19:06:53.877Z"
@@ -142,10 +142,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2025-11-15T17:39:52Z",
-            "open_issues": 28,
+            "open_issues": 29,
             "owner": "EleutherAI",
             "repo": "pythia",
-            "stars": 3010,
+            "stars": 3011,
             "topics": []
           },
           "first_seen": "2026-08-28T19:06:53.877Z"
@@ -166,7 +166,7 @@
             "open_issues": 38,
             "owner": "jalammar",
             "repo": "ecco",
-            "stars": 2107,
+            "stars": 2106,
             "topics": [
               "explorables",
               "language-models",
@@ -191,10 +191,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-06-30T16:05:40Z",
-            "open_issues": 38,
+            "open_issues": 39,
             "owner": "MeetKai",
             "repo": "functionary",
-            "stars": 1591,
+            "stars": 1592,
             "topics": [
               "agents",
               "ai",
@@ -244,7 +244,7 @@
             "open_issues": 27,
             "owner": "kmeng01",
             "repo": "rome",
-            "stars": 797,
+            "stars": 798,
             "topics": [
               "gpt",
               "interpretability",
@@ -293,8 +293,8 @@
             "id": 406341006,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T09:52:02Z",
-            "open_issues": 31,
+            "last_commit": "2026-11-30T12:07:22Z",
+            "open_issues": 29,
             "owner": "inseq-team",
             "repo": "inseq",
             "stars": 478,
@@ -574,27 +574,6 @@
         },
         {
           "node_type": "item",
-          "title": "SpellGPT",
-          "description": "Explores GPT-3’s ability to spell own token strings.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "An experimental tool to explore GPT-3's \"miraculous\" ability not only to spell its own token strings (it being a \"character blind\" model) but also to use spelling as a means to produce novel outputs triggered by various \"glitch tokens\" (\" SolidGoldMagikarp\", et al.)",
-            "homepage": null,
-            "id": 654225084,
-            "language": "Python",
-            "license": "CC0-1.0",
-            "last_commit": "2023-10-03T11:40:37Z",
-            "open_issues": 0,
-            "owner": "mwatkins1970",
-            "repo": "SpellGPT",
-            "stars": 12,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T19:06:53.877Z"
-        },
-        {
-          "node_type": "item",
           "title": "Oumi Weights Lab",
           "description": "Agent skill and persistent worker for ablating, editing, and swapping an open LLM's weights, measuring each change's effect on its answers, and undoing it exactly.",
           "children": [],
@@ -609,7 +588,7 @@
             "open_issues": 20,
             "owner": "oumi-ai",
             "repo": "weights-lab",
-            "stars": 12,
+            "stars": 13,
             "topics": [
               "ablation",
               "agent-skills",
@@ -633,6 +612,27 @@
             ]
           },
           "first_seen": "2026-11-05T14:59:50.466Z"
+        },
+        {
+          "node_type": "item",
+          "title": "SpellGPT",
+          "description": "Explores GPT-3’s ability to spell own token strings.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "An experimental tool to explore GPT-3's \"miraculous\" ability not only to spell its own token strings (it being a \"character blind\" model) but also to use spelling as a means to produce novel outputs triggered by various \"glitch tokens\" (\" SolidGoldMagikarp\", et al.)",
+            "homepage": null,
+            "id": 654225084,
+            "language": "Python",
+            "license": "CC0-1.0",
+            "last_commit": "2023-10-03T11:40:37Z",
+            "open_issues": 0,
+            "owner": "mwatkins1970",
+            "repo": "SpellGPT",
+            "stars": 12,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T19:06:53.877Z"
         },
         {
           "node_type": "item",
@@ -753,7 +753,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T15:54:27.217Z",
+    "last_updated": "2026-11-30T19:46:44.447Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Large Language Model (LLM) Interpretability resources.",

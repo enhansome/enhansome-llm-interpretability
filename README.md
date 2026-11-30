@@ -12,19 +12,19 @@ A curated list of amazingly awesome tools, papers, articles, and communities foc
 
 ### LLM Interpretability Tools
 
-* [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,251 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01 — capture the real LLM request/response stream and replay it offline.
+* [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) ⭐ 1,257 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-01 — capture the real LLM request/response stream and replay it offline.
   *Tools and libraries for LLM interpretability and analysis.*
 
 1. [Vanna](https://github.com/vanna-ai/vanna) ⚠️ Archived - Abstractions to use RAG to generate SQL with any LLM
-2. [Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,479 | 🐛 1,317 | 🌐 Python | 📅 2026-11-29 - AI Observability & Evaluation - Evaluate, troubleshoot, and fine tune your LLM, CV, and NLP models in a notebook.
-3. [TransformerLens](https://github.com/neelnanda-io/TransformerLens) ⭐ 4,113 | 🐛 21 | 🌐 Python | 📅 2026-11-29 - A Library for Mechanistic Interpretability of Generative Language Models.
-4. [Pythia](https://github.com/EleutherAI/pythia) ⭐ 3,010 | 🐛 28 | 🌐 Jupyter Notebook | 📅 2025-11-15 - Interpretability analysis to understand how knowledge develops and evolves during training in autoregressive transformers.
-5. [ecco](https://github.com/jalammar/ecco) ⭐ 2,107 | 🐛 38 | 🌐 Jupyter Notebook | 📅 2024-08-15 - A python library for exploring and explaining Natural Language Processing models using interactive visualizations.
-6. [Functionary](https://github.com/MeetKai/functionary) ⭐ 1,591 | 🐛 38 | 🌐 Python | 📅 2026-06-30 - Chat language model that can interpret and execute functions/plugins.
+2. [Phoenix](https://github.com/Arize-ai/phoenix) ⭐ 12,490 | 🐛 1,313 | 🌐 Python | 📅 2026-11-30 - AI Observability & Evaluation - Evaluate, troubleshoot, and fine tune your LLM, CV, and NLP models in a notebook.
+3. [TransformerLens](https://github.com/neelnanda-io/TransformerLens) ⭐ 4,116 | 🐛 21 | 🌐 Python | 📅 2026-11-30 - A Library for Mechanistic Interpretability of Generative Language Models.
+4. [Pythia](https://github.com/EleutherAI/pythia) ⭐ 3,011 | 🐛 29 | 🌐 Jupyter Notebook | 📅 2025-11-15 - Interpretability analysis to understand how knowledge develops and evolves during training in autoregressive transformers.
+5. [ecco](https://github.com/jalammar/ecco) ⭐ 2,106 | 🐛 38 | 🌐 Jupyter Notebook | 📅 2024-08-15 - A python library for exploring and explaining Natural Language Processing models using interactive visualizations.
+6. [Functionary](https://github.com/MeetKai/functionary) ⭐ 1,592 | 🐛 39 | 🌐 Python | 📅 2026-06-30 - Chat language model that can interpret and execute functions/plugins.
 7. [Automated Interpretability](https://github.com/openai/automated-interpretability) ⚠️ Archived - Code for automatically generating, simulating, and scoring explanations of neuron behavior.
-8. [Rome](https://github.com/kmeng01/rome) ⭐ 797 | 🐛 27 | 🌐 Python | 📅 2024-04-20 - Locating and editing factual associations in GPT.
+8. [Rome](https://github.com/kmeng01/rome) ⭐ 798 | 🐛 27 | 🌐 Python | 📅 2024-04-20 - Locating and editing factual associations in GPT.
 9. [Git Re-Basin](https://github.com/samuela/git-re-basin) ⭐ 519 | 🐛 7 | 🌐 Python | 📅 2023-03-07 - Code release for "Git Re-Basin: Merging Models modulo Permutation Symmetries.”
-10. [Inseq](https://github.com/inseq-team/inseq) ⭐ 478 | 🐛 31 | 🌐 Python | 📅 2026-11-27 - Interpretability for sequence generation models.
+10. [Inseq](https://github.com/inseq-team/inseq) ⭐ 478 | 🐛 29 | 🌐 Python | 📅 2026-11-30 - Interpretability for sequence generation models.
 11. [Attention Analysis](https://github.com/clarkkev/attention-analysis) ⭐ 475 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2021-04-04 - Analyzing attention maps from BERT transformer.
 12. [Awesome-Attention-Heads](https://github.com/IAAR-Shanghai/Awesome-Attention-Heads) ⭐ 414 | 🐛 4 | 🌐 TeX | 📅 2025-03-02 - A carefully compiled list that summarizes the diverse functions of the attention heads.
 13. [Sparse Autoencoder](https://github.com/ai-safety-foundation/sparse_autoencoder) ⭐ 309 | 🐛 16 | 🌐 Python | 📅 2024-07-20 - Sparse Autoencoder for Mechanistic Interpretability.
@@ -34,8 +34,8 @@ A curated list of amazingly awesome tools, papers, articles, and communities foc
 17. [brainscope](https://github.com/moudrkat/brainscope) ⭐ 57 | 🐛 1 | 🌐 Python | 📅 2026-11-16 - OpenAI-compatible server with a live view into any Hugging Face model's residual stream.
 18. [Floom](https://github.com/FloomAI/Floom) ⭐ 48 | 🐛 0 | 🌐 C# | 📅 2024-11-17 AI gateway and marketplace for developers, enables streamlined integration of AI features into products
 19. [Every Other Token](https://github.com/Mattbusel/Every-Other-Token) ⭐ 32 | 🐛 3 | 🌐 Rust | 📅 2026-11-15 - Rust CLI and web UI that shows each streamed token's confidence, perplexity and top alternatives from logprobs (OpenAI, OpenRouter, Ollama or an exact local model), with occlusion attribution of prompt words.
-20. [SpellGPT](https://github.com/mwatkins1970/SpellGPT) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2023-10-03 - Explores GPT-3’s ability to spell own token strings.
-21. [Oumi Weights Lab](https://github.com/oumi-ai/weights-lab) ⭐ 12 | 🐛 20 | 🌐 Python | 📅 2026-11-08 - Agent skill and persistent worker for ablating, editing, and swapping an open LLM's weights, measuring each change's effect on its answers, and undoing it exactly.
+20. [Oumi Weights Lab](https://github.com/oumi-ai/weights-lab) ⭐ 13 | 🐛 20 | 🌐 Python | 📅 2026-11-08 - Agent skill and persistent worker for ablating, editing, and swapping an open LLM's weights, measuring each change's effect on its answers, and undoing it exactly.
+21. [SpellGPT](https://github.com/mwatkins1970/SpellGPT) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2023-10-03 - Explores GPT-3’s ability to spell own token strings.
 22. [probascope](https://github.com/moudrkat/probascope) ⭐ 5 | 🐛 0 | 🌐 Vue | 📅 2026-11-12 - Android app that runs a decision model on the phone and shows where in the layers its answer formed.
 23. [Neurolume](https://github.com/Yiteng-CHEN/neurolume) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-11-06 - Local app for Apple Silicon (MLX) that shows per-layer activity, a logit lens and per-token confidence while you chat with or fine-tune a model.
 24. [Circuit Lantern](https://github.com/IlyaKhalafi/CircuitLantern) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-18 - A local web app for transformer activation tracing, causal interventions, and sparse autoencoder experiments.
@@ -161,4 +161,4 @@ Please see [CONTRIBUTING](https://github.com/JShollaj/awesome-llm-interpretabili
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
