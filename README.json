@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "Continuum-AI-Corp",
             "repo": "OrcaReplay",
-            "stars": 1257,
+            "stars": 1266,
             "topics": [
               "agent-debugging",
               "agent-tracing",
@@ -56,7 +56,7 @@
             "open_issues": 288,
             "owner": "vanna-ai",
             "repo": "vanna",
-            "stars": 23786,
+            "stars": 23791,
             "topics": [
               "agent",
               "ai",
@@ -82,11 +82,11 @@
             "id": 564072810,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T18:42:52Z",
-            "open_issues": 1313,
+            "last_commit": "2026-12-02T01:22:06Z",
+            "open_issues": 1292,
             "owner": "Arize-ai",
             "repo": "phoenix",
-            "stars": 12490,
+            "stars": 12515,
             "topics": [
               "agents",
               "ai-monitoring",
@@ -120,11 +120,11 @@
             "id": 529394355,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T17:02:53Z",
-            "open_issues": 21,
+            "last_commit": "2026-12-01T17:05:05Z",
+            "open_issues": 19,
             "owner": "TransformerLensOrg",
             "repo": "TransformerLens",
-            "stars": 4116,
+            "stars": 4121,
             "topics": []
           },
           "first_seen": "2026-08-28T19:06:53.877Z"
@@ -142,10 +142,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2025-11-15T17:39:52Z",
-            "open_issues": 29,
+            "open_issues": 30,
             "owner": "EleutherAI",
             "repo": "pythia",
-            "stars": 3011,
+            "stars": 3012,
             "topics": []
           },
           "first_seen": "2026-08-28T19:06:53.877Z"
@@ -194,7 +194,7 @@
             "open_issues": 39,
             "owner": "MeetKai",
             "repo": "functionary",
-            "stars": 1592,
+            "stars": 1593,
             "topics": [
               "agents",
               "ai",
@@ -297,7 +297,7 @@
             "open_issues": 29,
             "owner": "inseq-team",
             "repo": "inseq",
-            "stars": 478,
+            "stars": 479,
             "topics": [
               "attribution-methods",
               "captum",
@@ -350,7 +350,7 @@
             "language": "TeX",
             "license": null,
             "last_commit": "2025-03-02T10:35:09Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "IAAR-Shanghai",
             "repo": "Awesome-Attention-Heads",
             "stars": 414,
@@ -709,7 +709,7 @@
             "open_issues": 0,
             "owner": "IlyaKhalafi",
             "repo": "CircuitLantern",
-            "stars": 1,
+            "stars": 2,
             "topics": [
               "large-language-models",
               "llm",
@@ -750,10 +750,58 @@
         }
       ],
       "title": "LLM Interpretability Tools"
+    },
+    {
+      "description": "Academic and industry papers on LLM interpretability.",
+      "items": [
+        {
+          "node_type": "item",
+          "title": "Extracting Lexical Features from Dialects via Interpretable Dialect Classifiers",
+          "description": "(NAACL 2024) - Uses post-hoc and intrinsic interpretability methods on dialect classifiers to extract distinguishing lexical features across Mandarin, Italian, and Low Saxon dialects without human linguistic experts. Code",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "[NAACL 24] Extracting Lexical Features from Dialects via Interpretable Dialect Classifiers",
+            "homepage": "https://aclanthology.org/2024.naacl-short.5/",
+            "id": 762074572,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2025-10-22T04:55:46Z",
+            "open_issues": 0,
+            "owner": "ruoyuxie",
+            "repo": "interpretable_dialect_classifier",
+            "stars": 7,
+            "topics": []
+          },
+          "first_seen": "2026-12-02T03:43:13.178Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior",
+          "description": "(NeurIPS 2026 Spotlight) - Proposes INNSteer, which learns a lightweight invertible neural network that maps LLM activations into a latent space where behaviors are linearly controllable; a latent translation mapped back through the exact inverse gives a nonlinear, input-dependent steering intervention. Code",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Source code for INNSteer paper",
+            "homepage": null,
+            "id": 1447884609,
+            "language": "Python",
+            "license": null,
+            "last_commit": "2026-11-11T22:02:28Z",
+            "open_issues": 0,
+            "owner": "nguyentuc",
+            "repo": "INNSteer",
+            "stars": 3,
+            "topics": []
+          },
+          "first_seen": "2026-12-02T03:43:13.178Z"
+        }
+      ],
+      "title": "LLM Interpretability Papers"
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T19:46:44.447Z",
+    "last_updated": "2026-12-02T03:43:13.178Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Large Language Model (LLM) Interpretability resources.",
@@ -761,7 +809,7 @@
       "id": 734955917,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-17T05:19:52Z",
+      "last_commit": "2026-12-01T00:31:22Z",
       "open_issues": 9,
       "owner": "JShollaj",
       "repo": "awesome-llm-interpretability",
@@ -771,7 +819,7 @@
         "awesome-list"
       ]
     },
-    "original_repository_sha": "37984a77ecc7784e74063fdc6a70e30ccce03e02",
+    "original_repository_sha": "b4b968d67d874f5a43858993408ef45de0a08397",
     "enhanced_repository": "enhansome/enhansome-llm-interpretability",
     "enhanced_repository_description": null,
     "title": "Awesome LLM Interpretability with stars"
