@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "Continuum-AI-Corp",
             "repo": "OrcaReplay",
-            "stars": 1266,
+            "stars": 1271,
             "topics": [
               "agent-debugging",
               "agent-tracing",
@@ -82,11 +82,11 @@
             "id": 564072810,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T01:22:06Z",
-            "open_issues": 1292,
+            "last_commit": "2026-12-03T07:03:45Z",
+            "open_issues": 1258,
             "owner": "Arize-ai",
             "repo": "phoenix",
-            "stars": 12515,
+            "stars": 12526,
             "topics": [
               "agents",
               "ai-monitoring",
@@ -121,10 +121,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-12-01T17:05:05Z",
-            "open_issues": 19,
+            "open_issues": 21,
             "owner": "TransformerLensOrg",
             "repo": "TransformerLens",
-            "stars": 4121,
+            "stars": 4122,
             "topics": []
           },
           "first_seen": "2026-08-28T19:06:53.877Z"
@@ -145,7 +145,7 @@
             "open_issues": 30,
             "owner": "EleutherAI",
             "repo": "pythia",
-            "stars": 3012,
+            "stars": 3017,
             "topics": []
           },
           "first_seen": "2026-08-28T19:06:53.877Z"
@@ -801,7 +801,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:43:13.178Z",
+    "last_updated": "2026-12-03T08:23:27.601Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Large Language Model (LLM) Interpretability resources.",
